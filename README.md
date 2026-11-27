@@ -1,24 +1,9 @@
-## 👋 Rafael Santos, 19 anos
+## 👋 Rafael Santos
 
-> Desenvolvedor Front-End focado em transformar ideias em interfaces interativas, modernas e acessíveis.  
-> Apaixonado por tecnologia, design e pela experiência do usuário. Escrevo código com propósito e criatividade.
+**19, Minas Gerais, Brazil 🇧🇷**
 
-### 🚀 Em que estou focado agora
+Front-end Developer focused on building modern web interfaces, applications, and digital experiences.
 
-Contribuo em projetos que unem performance, acessibilidade e design  
-Aperfeiçoo meus conhecimentos com tecnologias modernas do ecossistema Front-End
+### 📬 Contact
 
-### 🌱 Sempre em evolução
-
-Sou curioso por natureza e estou sempre testando novas ferramentas e conceitos  
-Compartilho conhecimento e busco contribuir com a comunidade sempre que possível
-
-### 🧠 Meus projetos refletem
-
-Boas práticas de desenvolvimento  
-Atenção aos detalhes visuais e funcionais  
-Um olhar constante para a usabilidade
-
-## 📬 Contato
-
-Entre em contato comigo pelo e-mail: **rael.devcode@gmail.com**
+**Email:** [rafael.devcode@gmail.com](mailto:rafael.devcode@gmail.com)
