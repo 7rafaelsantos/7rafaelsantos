@@ -19,10 +19,6 @@ Boas práticas de desenvolvimento
 Atenção aos detalhes visuais e funcionais  
 Um olhar constante para a usabilidade
 
-## 🔧 Minhas Skills
-
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,react,vite,tailwind,typescript,git,solidjs,bootstrap,svelte,jquery)](https://skillicons.dev)
-
 ## 📬 Contato
 
 Entre em contato comigo pelo e-mail: **rael.devcode@gmail.com**
