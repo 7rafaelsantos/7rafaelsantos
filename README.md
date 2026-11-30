@@ -6,4 +6,4 @@ Front-end Developer focused on building modern web interfaces, applications, and
 
 ### 📬 Contact
 
-**Email:** [rafael.devcode@gmail.com](mailto:rafael.devcode@gmail.com)
+**Email:** [rael.devcode@gmail.com](mailto:rafael.devcode@gmail.com)
